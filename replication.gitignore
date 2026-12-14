@@ -1,0 +1,36 @@
+# Local data and generated outputs
+/data/
+/Marshall_data/
+/tables/
+/figures/
+/section6_new/
+/simulation_test/
+# Data formats and archives anywhere
+*.dta
+*.DTA
+*.rds
+*.RDS
+*.RData
+*.rdata
+*.csv
+*.tsv
+*.sav
+*.por
+*.parquet
+*.xlsx
+*.xls
+*.zip
+*.tar
+*.gz
+*.7z
+# Logs, local metadata and temporary files
+*.log
+*.smcl
+*.tmp
+*.bak
+*.stswp
+.Rhistory
+.Rproj.user/
+.Ruserdata
+.DS_Store
+__MACOSX/
